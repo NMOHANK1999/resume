@@ -1,0 +1,122 @@
+\documentclass{resume} % Use the custom resume.cls style
+\usepackage{fontawesome}
+\usepackage{textcomp}
+
+\usepackage[left=0.5in,top=0.25in,right=0.5in,bottom=0.18in]{geometry} % Document margins
+\makeatletter
+\def\@listi{\leftmargin\leftmargini
+  \parsep 1.5pt
+  \topsep 4pt
+  \itemsep 3pt
+  \partopsep 0pt}
+\let\@listI\@listi
+\def\@listii{\leftmargin\leftmarginii
+  \labelwidth\leftmarginii
+  \advance\labelwidth-\labelsep
+  \topsep 3pt
+  \parsep 0pt
+  \itemsep 3.5pt
+  \partopsep 0pt}
+\makeatother
+\def\sectionskip{\smallskip}
+\def\sectionlineskip{\smallskip}
+\AtBeginDocument{\setlength{\parskip}{5.5pt plus 1pt minus 0.5pt}}
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}} 
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\newlength{\skilllabelwidth}
+\settowidth{\skilllabelwidth}{\textbf{Frameworks \& Libraries:}}
+\name{Nishanth Mohankumar} % Your name
+% You can merge both of these into a single line, if you do not have a website.
+\vspace{-0.25em}
+\address{(412) 339-6932 \\
+\href{mailto:nishanth2818@gmail.com}{nishanth2818@gmail.com} \\ \href{https://www.linkedin.com/in/nishanth-mohankumar/}{LinkedIn} 
+} 
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Education}
+
+    {\bf Carnegie Mellon University } \hfill {Pittsburgh, PA}\\
+    Master of Science in Artificial Intelligence Engineering, GPA: 4.0/4.0 \hfill {Aug 2023 - Dec 2024}\\[0.55em]
+    {\bf National Institute of Technology Karnataka} \hfill {Surathkal, India}\\
+    Bachelor of Technology, GPA: 9.01/10 \hfill {Jul 2018 – May 2022}
+    \end{rSection}
+
+%----------------------------------------------------------------------------------------
+% EXPERIENCE
+% ----------------------------------------------------------------------------
+
+\begin{rSection}{EXPERIENCE}
+
+\textbf{C3.AI} \hfill Jan 2025 \textendash{} Present\\ 
+\textit{Data Scientist, R\&D, Developer Productivity} \hfill San Francisco, CA
+
+\hspace{1.1em}\textit{\textbf{C3 Code}} (C3's flagship \textbf{Natural Language Application Builder})
+\begin{itemize}
+    \item Defined product usage metrics; \textbf{user satisfaction, agent performance, cost, and latency metrics}, guiding the product and engineering roadmap.
+    \item Built an observability application spanning all c3 code deployments to track usage metrics, \textbf{agent errors, usage patterns, and feature request modes}, and compare performance and cost across model-harness combinations.
+    \item \textbf{Reduced User Criticism rate by 45\%} by improving agent capabilities, C3 SDK context, fixing code defects, and standardizing agent-generated application frontends.
+    \item Selected default models by evaluating model-harness combinations on performance, cost, and latency \textbf{Pareto frontiers} on a live basis.
+    \item \textbf{Increased captured feedback 16$\times$} by defining implicit behavioral metrics to trigger feedback collection.
+    \item Co-developed \textbf{C3 Enterprise Bench}, a evaluation framework for end-to-end application building testing, with workflows that automatically convert common user feature requests into test cases.
+\end{itemize}
+
+\vspace{0.32em}
+\hspace{1.1em}\textit{\textbf{Narwhal}} (\textbf{C3 LLM adapted from open-source models})
+\begin{itemize}
+    \item \textbf{Adapted 30 billion+} parameter models through \textbf{continual pretraining, SFT, and reinforcement learning} using VERL, Unsloth, and Accelerate on Azure ML; designed \textbf{GRPO} rewards and implemented \textbf{agentic correction} and \textbf{consensus voting}.
+    \item Built \textbf{synthetic-data generation pipelines} generating 1,500+ SFT and RL examples from usage data, documentation, and code, contributing to a \textbf{14\% improvement} on internal benchmarks.
+    \item Created \textbf{three C3DSL evaluation benchmarks} with \textbf{750 questions each} across question answering and coding.
+\end{itemize}
+
+\vspace{0.32em}
+\hspace{1.1em}\textit{\textbf{C3 MCP}} (\textbf{C3 SDK context tool for frontier language models})
+\begin{itemize}
+    \item Led usage analysis and built evaluation benchmarks for every C3 MCP tool.
+    \item Improved tool-benchmark performance by 9\% through automatic prompt optimization using \textbf{GEPA} and \textbf{MAESTRO}.
+\end{itemize}
+
+\vspace{0.32em}
+\hspace{1.1em}\textit{\textbf{Technical Leadership}}
+\begin{itemize}
+    \item Led weekly company-wide GenAI knowledge-sharing sessions with 1,000+ invitees.
+    \item Mentored two interns and one new hire; represented C3 at multiple career fairs.
+\end{itemize}
+
+\textbf{Asurion} \hfill May 2024 - Aug 2024\\ 
+\textit{Data Science Intern} \hfill Nashville, TN
+ \begin{itemize}
+    \item Improved the \textbf{purchase-propensity prediction model}'s AUC by 4\% by augmenting CatBoost with customer cues and sentiment extracted from call transcripts using GPT, Mistral, and Haiku, leading to incremental annual sales of \textbf{\$4 million}.
+ \end{itemize}
+
+\textbf{Mercedes-Benz R\&D} \hfill May 2022 - Dec 2022\\ 
+\textit{R\&D Intern}
+ \begin{itemize}
+    \item Developed \textbf{brake-squeal detection models} from spectrograms using object detection and traditional CV models, achieving 0.35 MAP.
+ \end{itemize}
+ 
+% \textbf{CAO's Lab, CMU} \hfill Feb 2023 - April 2024\\ 
+% \textit{Research Assistant} \hfill Pittsburgh, PA
+%  \begin{itemize}
+%     \itemsep -0.4em
+%     \item Developed a Binocular 3-D hand pose estimation system mapping multiple 2D views to 3D space using MediaPipe and Photogrammetry techniques such as Calibration and Triangulation, achieving an RMSE of 1.3 on 60 FPS cameras.
+%     \item Designed Diagnostic Models for Traumatic Brain Injury and Autism from F-MRI Data. Used Contrastive-VAE for removal of confounding brain contour variations, Used Contrastive-PCA and PCA for dimensionality reduction and Clustering.
+%  \end{itemize}
+
+\end{rSection} 
+
+%----------------------------------------------------------------------------------------
+% TECHINICAL STRENGTHS	
+%----------------------------------------------------------------------------------------
+\begin{rSection}{SKILLS}
+\begin{tabular}{@{}l@{\hspace{0.6em}}p{\dimexpr\linewidth-\skilllabelwidth-0.6em\relax}@{}}
+\textbf{Languages \& Web:} & Python, SQL, JavaScript, Bash, HTML/CSS, C, C++ \\[0.4em]
+\textbf{Frameworks \& Libraries:} & PyTorch, Hugging Face, Accelerate, VERL, Unsloth, PEFT, LoRA, LangChain, FastMCP, smolagents, scikit-learn, pandas, CatBoost, OpenCV\\[0.4em]
+\textbf{Platforms \& Tools:} & Azure ML, AWS, Google Cloud, Docker, Git, OpenAI API, Anthropic API, Kafka, DynamoDB, PrestoDB, Node.js
+\end{tabular}
+\end{rSection}
+
+\end{document}
