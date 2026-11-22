@@ -12,8 +12,8 @@
 
 ## Key Customizations Made
 
-- Added a concise Professional Summary using documented C3 AI outcomes: 45% lower user criticism, 16× higher feedback capture, and 9% stronger tool benchmarks.
-- Moved Technical Expertise ahead of Experience and organized it by agent/evaluation systems, LLM development, and languages/platforms.
+- Added a concise Professional Summary positioning two years of experience in production-grade agentic and MCP frameworks, self-healing feedback loops, model training, and evaluation systems.
+- Moved Technical Expertise ahead of Experience and organized it by programming, ML/LLM development, agent frameworks, evaluation frameworks, prompt optimization, and platforms/data.
 - Kept C3 Code and C3 MCP ahead of model-adaptation work to lead with the closest fit for agent behavior, evaluation, tool use, production feedback loops, and developer tooling.
 - Removed assumed-skill clutter (Git and SQL) and avoided unsupported seniority or scope claims.
 - Kept Education last and retained the one-page constraint.
