@@ -38,7 +38,7 @@
 % PROFESSIONAL SUMMARY
 %----------------------------------------------------------------------------------------
 \begin{rSection}{Professional Summary}
-{\small Applied AI Scientist with 2 years of experience building production-grade agentic systems, MCP frameworks, and post-training pipelines for long-horizon application-building workflows. Leads data science for C3 Code, owning the roadmap and observability systems that turn agent traces into latency, cost, robustness, and failure-mode improvements.}
+{\small Applied AI Scientist with 2 years of experience building production-grade agentic systems, MCP frameworks, and post-training pipelines for long-horizon application-building workflows. Leads data science for C3 Code, owning the roadmap, measurement strategy, and feedback systems that turn production traces into agent latency, cost, robustness, and failure-mode improvements.}
 \end{rSection}
 
 %----------------------------------------------------------------------------------------
@@ -53,17 +53,22 @@
 
 \hspace{1.1em}\textit{\textbf{C3 Code}} (C3's flagship \textbf{Natural Language Application Builder})
 \begin{itemize}
-    \item Led data science for C3 Code across roadmap, metrics, and experiments for a natural-language application builder deployed in \textbf{100+ environments} and used by \textbf{2K+ users}.
-    \item Built the production observability system processing \textbf{20 GB/week} of agent traces; defined frustration, struggle, P90/P95 latency and cost, repatch, abandonment, and tool-robustness signals used by engineers, product managers, and VPs.
-    \item Designed dual error-mining pipelines from implicit feedback and full sessions, achieving \textbf{100\% recall} on evaluated error modes and \textbf{85\% human agreement} on precision; packaged UI, backend, security, GitHub, and data-integration failures for self-healing review loops.
-    \item Increased behavioral feedback capture \textbf{25$\times$} beyond the thumbs-up/down baseline; reduced typical agent builds from \textbf{50 to 30 minutes} and user criticism by \textbf{45\%} through targeted agent, context, defect, and generated-UI improvements.
-    \item Built \textbf{C3 Enterprise Bench}, a 40+ workload suite of production-derived end-to-end application-building tasks (\textbf{200--2,000 calls}; \textbf{30 minutes to hours}) with unit-regression and generated-UI tests.
+    \item Led data science across the C3 Code roadmap, metrics, experiments, team coordination, and product decisions for a natural-language application builder deployed in \textbf{100+ environments} and used by \textbf{2K+ users}, each building roughly \textbf{50 applications}.
+    \item Defined long-horizon agent success for end-to-end application building: individual requests span \textbf{200--2,000 calls} and run from \textbf{30 minutes to several hours}.
+    \item Built the production observability system processing \textbf{20 GB/week} of text-only user turns, questions, and agent steps; defined frustration, struggle, P90/P95 latency and cost, repatch, abandonment, and tool-robustness signals for engineers, product managers, and VPs.
+    \item Instrumented agent robustness through successful tool-call, tool-error, and silent-tool-error rates; used live Pareto analysis of performance, cost, and latency to select default model--harness configurations.
+    \item Designed two complementary error-mining pipelines--one from implicit feedback and one from full-session data--achieving \textbf{100\% recall} on evaluated error modes and \textbf{85\% human agreement} on precision.
+    \item Converted UI, backend, security, GitHub-integration, and data-integration failures into structured error packets automatically consumed by self-healing review loops.
+    \item Defined implicit behavioral signals for frustration, struggle, repatch, and abandonment, increasing feedback capture \textbf{25$\times$} beyond the thumbs-up/down baseline.
+    \item Built latency and cost feedback loops that reduced typical agent builds from \textbf{50 to 30 minutes}; lowered user criticism by \textbf{45\%} through targeted agent, context, defect, and generated-UI improvements.
+    \item Built \textbf{C3 Enterprise Bench}, a 40+ workload suite mined from production traces for end-to-end application building, with unit/regression and generated-UI tests across predictive applications, regression workflows, and data connectors.
 \end{itemize}
 
 \vspace{0.1em}
 \hspace{1.1em}\textit{\textbf{C3 MCP}} (\textbf{C3 SDK context tool for frontier language models})
 \begin{itemize}
-    \item Built per-tool evaluation and automatic prompt-optimization pipelines for C3 MCP, which gives frontier language models C3 SDK context; improved aggregate tool benchmarks by \textbf{9\%} (GEPA, MAESTRO).
+    \item Built usage analysis and per-tool evaluation pipelines for C3 MCP, which gives frontier language models C3 SDK context, spanning individual-tool benchmarks.
+    \item Applied automated prompt optimization to each MCP tool, improving aggregate tool benchmarks by \textbf{9\%} (GEPA, MAESTRO).
 \end{itemize}
 
 \vspace{0.1em}
