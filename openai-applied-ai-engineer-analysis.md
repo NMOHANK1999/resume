@@ -2,7 +2,7 @@
 
 **Date:** November 22, 2026
 **Job URL:** https://openai.com/careers/applied-ai-engineer-codex-core-agent-san-francisco/
-**Archetype:** Solver / Architect — inferred from the role's focus on the core agent execution loop, production performance, evaluation, and agent behavior.
+**Role alignment:** Applied AI Engineer — the role focuses on the core agent execution loop, production performance, evaluation, and agent behavior.
 
 ## Keyword Coverage
 
@@ -15,7 +15,7 @@
 - Added a concise Professional Summary using documented C3 AI outcomes: 45% lower user criticism, 16× higher feedback capture, and 9% stronger tool benchmarks.
 - Moved Technical Expertise ahead of Experience and organized it by agent/evaluation systems, LLM development, and languages/platforms.
 - Kept C3 Code and C3 MCP ahead of model-adaptation work to lead with the closest fit for agent behavior, evaluation, tool use, production feedback loops, and developer tooling.
-- Removed assumed-skill clutter (Git and SQL) and avoided unsupported Staff-level scope claims.
+- Removed assumed-skill clutter (Git and SQL) and avoided unsupported seniority or scope claims.
 - Kept Education last and retained the one-page constraint.
 
 ## Interview Talking Points
