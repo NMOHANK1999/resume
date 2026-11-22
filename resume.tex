@@ -5,26 +5,26 @@
 \usepackage[left=0.5in,top=0.25in,right=0.5in,bottom=0.18in]{geometry} % Document margins
 \makeatletter
 \def\@listi{\leftmargin\leftmargini
-  \parsep 1.5pt
-  \topsep 4pt
-  \itemsep 3pt
+  \parsep 0pt
+  \topsep 1.5pt
+  \itemsep 1.25pt
   \partopsep 0pt}
 \let\@listI\@listi
 \def\@listii{\leftmargin\leftmarginii
   \labelwidth\leftmarginii
   \advance\labelwidth-\labelsep
-  \topsep 3pt
+  \topsep 1pt
   \parsep 0pt
-  \itemsep 3.5pt
+  \itemsep 1.25pt
   \partopsep 0pt}
 \makeatother
-\def\sectionskip{\smallskip}
-\def\sectionlineskip{\smallskip}
-\AtBeginDocument{\setlength{\parskip}{5.5pt plus 1pt minus 0.5pt}}
+\def\sectionskip{\vspace{1pt}}
+\def\sectionlineskip{\vspace{1pt}}
+\AtBeginDocument{\setlength{\parskip}{0pt}}
 \newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}} 
 \newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
 \newlength{\skilllabelwidth}
-\settowidth{\skilllabelwidth}{\textbf{Agent Systems \& Evaluation:}}
+\settowidth{\skilllabelwidth}{\textbf{Evaluation \& Optimization:}}
 \name{Nishanth Mohankumar} % Your name
 % You can merge both of these into a single line, if you do not have a website.
 \vspace{-0.25em}
@@ -46,9 +46,11 @@
 %----------------------------------------------------------------------------------------
 \begin{rSection}{Technical Expertise}
 \begin{tabular}{@{}l@{\hspace{0.6em}}p{\dimexpr\linewidth-\skilllabelwidth-0.6em\relax}@{}}
-\textbf{Agent Systems \& Evaluation:} & C3 Code, C3 MCP, GEPA, MAESTRO, LangChain, FastMCP, smolagents \\[0.4em]
-\textbf{LLM Development:} & PyTorch, Hugging Face, Accelerate, VERL, Unsloth, SFT, reinforcement learning, GRPO, PEFT, LoRA \\[0.4em]
-\textbf{Languages \& Platforms:} & Python, C++, JavaScript, Bash, Azure ML, AWS, Google Cloud, Kafka, DynamoDB, PrestoDB, OpenAI API, Anthropic API
+\textbf{Programming:} & Python, SQL, JavaScript, Bash, C, C++ \\[0.4em]
+\textbf{ML \& LLM Development:} & PyTorch, Hugging Face, Accelerate, VERL, Unsloth, SFT, reinforcement learning, GRPO, PEFT, LoRA \\[0.4em]
+\textbf{Agent Engineering:} & LangChain, FastMCP, smolagents, OpenAI API, Anthropic API \\[0.4em]
+\textbf{Evaluation \& Optimization:} & Benchmark design, prompt optimization, GEPA, MAESTRO \\[0.4em]
+\textbf{Platforms \& Data:} & Azure ML, AWS, Google Cloud, Docker, Kafka, DynamoDB, PrestoDB, Node.js
 \end{tabular}
 \end{rSection}
 
@@ -65,21 +67,21 @@
 \hspace{1.1em}\textit{\textbf{C3 Code}} (C3's flagship \textbf{Natural Language Application Builder})
 \begin{itemize}
     \item Defined product metrics for \textbf{user satisfaction, agent performance, cost, and latency}, shaping the product and engineering roadmap.
-    \item Built observability across all C3 Code deployments to diagnose \textbf{agent errors, usage patterns, and feature requests} and compare model--harness performance and cost.
+    \item Built production-grade observability and feedback loops across C3 Code agent traces, diagnosing \textbf{agent errors, usage patterns, and feature requests} and comparing model--harness performance and cost.
     \item \textbf{Reduced user-criticism rate by 45\%} by improving agent capabilities and C3 SDK context, fixing defects, and standardizing agent-generated application front ends.
     \item Selected default models using live Pareto analysis of \textbf{performance, cost, and latency} across model--harness combinations.
     \item \textbf{Increased captured feedback 16$\times$} by defining implicit behavioral metrics that trigger feedback collection.
     \item Co-developed \textbf{C3 Enterprise Bench}, an end-to-end application-building evaluation framework that turns common feature requests into test cases.
 \end{itemize}
 
-\vspace{0.32em}
+\vspace{0.1em}
 \hspace{1.1em}\textit{\textbf{C3 MCP}} (\textbf{C3 SDK context tool for frontier language models})
 \begin{itemize}
     \item Led usage analysis and developed evaluation benchmarks for every C3 MCP tool, which provides frontier language models with C3 SDK context.
     \item Improved tool-benchmark performance by \textbf{9\%} through automatic prompt optimization using \textbf{GEPA} and \textbf{MAESTRO}.
 \end{itemize}
 
-\vspace{0.32em}
+\vspace{0.1em}
 \hspace{1.1em}\textit{\textbf{Narwhal}} (\textbf{C3 LLM adapted from open-source models})
 \begin{itemize}
     \item \textbf{Adapted 30 billion+}-parameter models through \textbf{continual pretraining, SFT, and reinforcement learning} with VERL, Unsloth, and Accelerate on Azure ML; designed \textbf{GRPO} rewards and implemented \textbf{agentic correction} and \textbf{consensus voting}.
@@ -87,7 +89,7 @@
     \item Created \textbf{three C3DSL evaluation benchmarks} with \textbf{750 questions each} across question answering and coding.
 \end{itemize}
 
-\vspace{0.32em}
+\vspace{0.1em}
 \hspace{1.1em}\textit{\textbf{Technical Leadership}}
 \begin{itemize}
     \item Led weekly company-wide GenAI knowledge-sharing sessions with 1,000+ invitees; mentored two interns and one new hire.
