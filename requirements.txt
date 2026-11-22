@@ -1,0 +1,11 @@
+# LaTeX dependencies for compiling resume.tex.
+# Install them with your TeX distribution (for example, TeX Live, MacTeX, or MiKTeX).
+array
+fontawesome
+geometry
+hyperref
+ifthen
+parskip
+textcomp
+
+# Build with: pdflatex resume.tex
