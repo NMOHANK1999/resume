@@ -38,7 +38,7 @@
 % PROFESSIONAL SUMMARY
 %----------------------------------------------------------------------------------------
 \begin{rSection}{Professional Summary}
-{\small Applied AI Scientist with 2 years of experience building production-grade agentic systems and MCP frameworks for long-horizon workflows. Leads data science for C3 Code, owning the end-to-end observability framework that turns agent traces into product signals and leading LLM training and evaluation from continual pretraining through fine-tuning and reinforcement learning.}
+{\small Applied AI Scientist with 2 years of experience building production-grade agentic systems, MCP frameworks, and post-training pipelines for long-horizon application-building workflows. Leads data science for C3 Code, owning the roadmap and observability systems that turn agent traces into latency, cost, robustness, and failure-mode improvements.}
 \end{rSection}
 
 %----------------------------------------------------------------------------------------
@@ -53,26 +53,24 @@
 
 \hspace{1.1em}\textit{\textbf{C3 Code}} (C3's flagship \textbf{Natural Language Application Builder})
 \begin{itemize}
-    \item Defined product metrics for \textbf{user satisfaction, agent performance, cost, and latency}, shaping the product and engineering roadmap.
-    \item Built production-grade observability and feedback loops across C3 Code agent traces, diagnosing \textbf{agent errors, usage patterns, and feature requests} and comparing model--harness performance and cost.
-    \item \textbf{Reduced user-criticism rate by 45\%} by improving agent capabilities and C3 SDK context, fixing defects, and standardizing agent-generated application front ends.
-    \item Selected default models using live Pareto analysis of \textbf{performance, cost, and latency} across model--harness combinations.
-    \item \textbf{Increased captured feedback 16$\times$} by defining implicit behavioral metrics that trigger feedback collection.
-    \item Co-developed \textbf{C3 Enterprise Bench}, an end-to-end application-building evaluation framework that turns common feature requests into test cases.
+    \item Led data science for C3 Code across roadmap, metrics, and experiments for a natural-language application builder deployed in \textbf{100+ environments} and used by \textbf{2K+ users}.
+    \item Built the production observability system processing \textbf{20 GB/week} of agent traces; defined frustration, struggle, P90/P95 latency and cost, repatch, abandonment, and tool-robustness signals used by engineers, product managers, and VPs.
+    \item Designed dual error-mining pipelines from implicit feedback and full sessions, achieving \textbf{100\% recall} on evaluated error modes and \textbf{85\% human agreement} on precision; packaged UI, backend, security, GitHub, and data-integration failures for self-healing review loops.
+    \item Increased behavioral feedback capture \textbf{25$\times$} beyond the thumbs-up/down baseline; reduced typical agent builds from \textbf{50 to 30 minutes} and user criticism by \textbf{45\%} through targeted agent, context, defect, and generated-UI improvements.
+    \item Built \textbf{C3 Enterprise Bench}, a 40+ workload suite of production-derived end-to-end application-building tasks (\textbf{200--2,000 calls}; \textbf{30 minutes to hours}) with unit-regression and generated-UI tests.
 \end{itemize}
 
 \vspace{0.1em}
 \hspace{1.1em}\textit{\textbf{C3 MCP}} (\textbf{C3 SDK context tool for frontier language models})
 \begin{itemize}
-    \item Led usage analysis and developed evaluation benchmarks for every C3 MCP tool, which provides frontier language models with C3 SDK context.
-    \item Improved tool-benchmark performance by \textbf{9\%} through automatic prompt optimization using \textbf{GEPA} and \textbf{MAESTRO}.
+    \item Built per-tool evaluation and automatic prompt-optimization pipelines for C3 MCP, which gives frontier language models C3 SDK context; improved aggregate tool benchmarks by \textbf{9\%} (GEPA, MAESTRO).
 \end{itemize}
 
 \vspace{0.1em}
 \hspace{1.1em}\textit{\textbf{Narwhal}} (\textbf{C3 LLM adapted from open-source models})
 \begin{itemize}
-    \item \textbf{Adapted 30 billion+}-parameter models through \textbf{continual pretraining, SFT, and reinforcement learning} with VERL, Unsloth, and Accelerate on Azure ML; designed \textbf{GRPO} rewards and implemented \textbf{agentic correction} and \textbf{consensus voting}.
-    \item Built \textbf{synthetic-data generation pipelines} that produced 1,500+ SFT and RL examples from usage data, documentation, and code, contributing to a \textbf{14\% improvement} on internal benchmarks.
+    \item \textbf{Adapted 30 billion+}-parameter models through \textbf{continual pretraining, SFT, and reinforcement learning} with VERL, Unsloth, and Accelerate on Azure ML; designed \textbf{GRPO} reward functions.
+    \item Built a post-training synthetic-data pipeline from C3 documentation, usage data, and internal GitHub repositories; generated nearly \textbf{3,000 SFT and RL examples}, improving internal benchmarks by \textbf{14\%}.
     \item Created \textbf{three C3DSL evaluation benchmarks} with \textbf{750 questions each} across question answering and coding.
 \end{itemize}
 
