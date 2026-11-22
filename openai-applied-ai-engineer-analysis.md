@@ -1,7 +1,7 @@
 # Resume Tailoring: OpenAI — Applied AI Engineer, Codex Core Agent
 
-**Date:** November 22, 2026  
-**Job URL:** https://openai.com/careers/applied-ai-engineer-codex-core-agent-san-francisco/  
+**Date:** November 22, 2026
+**Job URL:** https://openai.com/careers/applied-ai-engineer-codex-core-agent-san-francisco/
 **Archetype:** Solver / Architect — inferred from the role's focus on the core agent execution loop, production performance, evaluation, and agent behavior.
 
 ## Keyword Coverage
