@@ -54,27 +54,28 @@
 \hspace{1.1em}\textit{\textbf{C3 Code}} (C3's enterprise-grade \textbf{Natural Language Application Builder})
 \begin{itemize}
     \item Led C3 Code's iterative agent-improvement program and production data flywheel across \textbf{100+ deployments} and \textbf{2K+ users}, turning production traces into prioritized improvements for engineering, product, and leadership.
-    \item Defined agent-performance criteria and product metrics for long-horizon application-building tasks spanning \textbf{200--2,000 calls} and \textbf{30 minutes to several hours}.
+    \item Defined agent-performance criteria and product metrics for long-horizon application-building tasks spanning \textbf{200+ calls} and \textbf{45+ minutes}.
     \item Co-developed \textbf{C3 Enterprise Bench}, a growing suite of \textbf{50+} production-derived, end-to-end application-building evaluations grounded in real usage data, with unit and generated-UI regression tests.
     \item Built the production observability platform for agent performance, cost, latency, user satisfaction, and robustness; established Pareto frontiers to select default model--harness configurations.
     \item Built two failure-analysis pipelines, achieving \textbf{100\% recall} on evaluated failure modes and \textbf{87\% agreement} with human reviewers; routed failures meeting frequency and severity thresholds into self-healing review loops that remediated them within \textbf{24 hours}.
     \item Iteratively improved user satisfaction through feedback-driven engineering fixes, increasing behavioral feedback capture \textbf{25$\times$} and reducing user criticism by \textbf{45\%}.
-    \item Closed latency and cost feedback loops by identifying common agent-behavior patterns and hardening execution paths through engineering fixes, reducing typical agent builds from \textbf{50 to 30 minutes}.
+    \item Closed latency and cost feedback loops by identifying common agent-behavior patterns and hardening execution paths through engineering fixes, reducing typical agent-build time by \textbf{40\%}.
 \end{itemize}
 
 \vspace{0.1em}
 \hspace{1.1em}\textit{\textbf{C3 MCP}} (\textbf{C3 SDK context tool for frontier language models})
 \begin{itemize}
-    \item Built usage analysis and per-tool tool-use evaluations for C3 MCP, which gives frontier language models C3 SDK context.
-    \item Improved tool-use benchmark performance by \textbf{9\%} through automated prompt optimization (GEPA, MAESTRO).
+    \item Defined usage metrics and developed per-tool evaluation suites.
+    \item Improved tool-use benchmark performance by \textbf{9\%} through automated prompt optimization (GEPA, MAESTRO); packaged the resulting framework for reuse by other teams.
 \end{itemize}
 
 \vspace{0.1em}
 \hspace{1.1em}\textit{\textbf{Narwhal}} (\textbf{C3 LLM adapted from open-source models})
 \begin{itemize}
-    \item \textbf{Adapted 30 billion+}-parameter models through \textbf{continual pretraining, SFT, and reinforcement learning} with VERL, Unsloth, and Accelerate on Azure ML; designed \textbf{GRPO} reward functions.
-    \item Built a post-training synthetic-data pipeline from C3 documentation, usage data, and internal GitHub repositories; generated nearly \textbf{3,000 SFT and RL examples}, improving internal benchmarks by \textbf{14\%}.
+    \item Adapted \textbf{30B+ parameter models} through continual pretraining, SFT, and reinforcement learning with VERL, Unsloth, and Accelerate on Azure ML.
+    \item Built a post-training synthetic-data generation pipeline from C3 documentation, usage data, and internal GitHub repositories; generated nearly \textbf{3,000 SFT and RL examples}, improving internal benchmarks by \textbf{14\%}.
     \item Created \textbf{three C3DSL evaluation benchmarks} with \textbf{750 questions each} across question answering and coding.
+    \item Assisted in developing GRPO post-training scripts.
 \end{itemize}
 
 \vspace{0.1em}
