@@ -25,8 +25,8 @@ Use this section as the canonical fact set for future tailoring. These are candi
 - Built and ran the production observability framework that turns agent traces into product signals; processes roughly **20 GB/week** of text-only traces containing user turns/questions and agent steps.
 - Defined and reported product signals for **frustration**, **struggle modes**, **P90/P95 latency**, **P90/P95 cost**, **repatch rate**, **abandon rate**, and **agent robustness** (successful tool calls, tool-error rate, and silent-tool-error rate).
 - Engineers, product managers, and VPs used the signals for product and engineering decisions.
-- Designed two complementary error-mode pipelines: one from implicit feedback and one from whole-session data. On evaluated error modes, the system achieved **100% recall** and **85% human agreement on precision**.
-- Packaged broad error modes--including UI, backend, security, GitHub integration, and data-integration failures--into structured packets for automated review by self-healing loops.
+- Built two failure-analysis pipelines. On evaluated failure modes, the system achieved **100% recall** and **87% agreement with human reviewers**.
+- Routed failures that met frequency and severity thresholds from agent traces into self-healing review loops that remediated them within **24 hours**.
 - Defined behavioral feedback metrics that increased captured feedback **25$\\times$** relative to the thumbs-up/thumbs-down baseline.
 - Instrumented latency and cost feedback loops; reduced a typical agent build from about **50 minutes to 30 minutes** (a **40% reduction**) and continue to improve it.
 - Previously reduced user criticism by **45%** through targeted agent, context, defect, and generated-UI improvements.
@@ -34,7 +34,7 @@ Use this section as the canonical fact set for future tailoring. These are candi
 ### Evaluation and MCP
 
 - Evaluation operates at three layers: language-model knowledge tasks, individual C3 MCP tools, and end-to-end C3 Code application-building workflows.
-- Built **C3 Enterprise Bench** from common production-trace use cases: **40+** end-to-end application-building workflows with unit/regression tests and UI tests for generated applications. Example task categories include GPA prediction, supply-chain regression applications, and data-lake/data connectors.
+- Co-developed **C3 Enterprise Bench**, a growing suite of **50+** production-derived end-to-end application-building workflows grounded in real usage data, with unit/regression tests and UI tests for generated applications. Example task categories include GPA prediction, supply-chain regression applications, and data-lake/data connectors.
 - Built per-tool C3 MCP evaluation and prompt-optimization pipelines. The framework gives frontier language models C3 SDK context. Applying GEPA and MAESTRO (prompt optimization techniques) improved aggregate benchmarks by **9%**.
 - The number of MCP tools, model/harness combinations, and benchmark tasks is still needed before adding a count to the resume.
 
@@ -62,10 +62,10 @@ Use this section as the canonical fact set for future tailoring. These are candi
 ## Interview Talking Points
 
 1. Explain how the 20 GB/week trace system generated frustration, struggle, P90/P95 latency/cost, and robustness signals that shaped the C3 Code roadmap.
-2. Walk through the dual error-mining pipelines, their 100% recall / 85% human-agreement result, and the handoff of structured error packets to self-healing loops.
+2. Walk through the dual failure-analysis pipelines, their 100% recall / 87% human-agreement result, and the frequency/severity-gated handoff to self-healing loops.
 3. Detail how latency/cost instrumentation cut typical builds from 50 to 30 minutes and how targeted capability, context, defect, and UI changes reduced criticism 45%.
 4. Show how implicit behavioral feedback increased feedback capture 25× beyond thumbs-up/thumbs-down, and how the data became evaluation and product-improvement input.
-5. Explain C3 Enterprise Bench's 40+ production-derived long-horizon workloads, the three-layer evaluation stack, and the 9% C3 MCP benchmark improvement.
+5. Explain C3 Enterprise Bench's growing 50+ production-derived long-horizon workloads, the three-layer evaluation stack, and the 9% C3 MCP benchmark improvement.
 
 ## Honest Assessment
 
