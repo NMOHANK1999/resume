@@ -1,0 +1,132 @@
+\documentclass{resume} % Use the custom resume.cls style
+\usepackage{textcomp}
+
+\usepackage[left=0.5in,top=0.25in,right=0.5in,bottom=0.18in]{geometry} % Document margins
+\makeatletter
+\def\@listi{\leftmargin\leftmargini
+  \parsep 0pt
+  \topsep 3pt
+  \itemsep 0pt
+  \partopsep 0pt}
+\let\@listI\@listi
+\def\@listii{\leftmargin\leftmarginii
+  \labelwidth\leftmarginii
+  \advance\labelwidth-\labelsep
+  \topsep 2.5pt
+  \parsep 0pt
+  \itemsep 0pt
+  \partopsep 0pt}
+\makeatother
+\def\sectionskip{\vspace{1pt}}
+\def\sectionlineskip{\vspace{1pt}}
+\AtBeginDocument{\setlength{\parskip}{0pt}}
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}} 
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\newlength{\skilllabelwidth}
+\settowidth{\skilllabelwidth}{\textbf{Evaluation Frameworks:}}
+\name{Nishanth Mohankumar} % Your name
+% You can merge both of these into a single line, if you do not have a website.
+\vspace{-0.25em}
+\address{(412) 339-6932 \\
+\href{mailto:nishanth2818@gmail.com}{nishanth2818@gmail.com} \\ \href{https://www.linkedin.com/in/nishanth-mohankumar/}{LinkedIn} 
+} 
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+% PROFESSIONAL SUMMARY
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Professional Summary}
+{\small Applied AI Scientist with 2+ years of experience evaluating and improving LLMs and agentic systems. Leads data science for C3 Code, developing production-grounded benchmarks, behavioral metrics, and failure-analysis pipelines for long-horizon agent workflows. Translates agent traces and user feedback into measurable improvements in reliability, user satisfaction, latency, and cost.}
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------
+% EXPERIENCE
+% ----------------------------------------------------------------------------
+
+\begin{rSection}{EXPERIENCE}
+
+\textbf{C3.AI} \hfill Jan 2025 \textendash{} Present\\ 
+\textit{Senior Data Scientist, R\&D+Developer Productivity} \hfill San Francisco, CA
+
+\vspace{1.5pt}
+\hspace{1.1em}\textit{\textbf{C3 Code}} (Enterprise-grade Natural Language Application Builder)
+\begin{itemize}
+    \item Co-developed \textbf{C3 Enterprise Bench}, a suite of 50+ production-derived, end-to-end application-building tasks grounded in real usage data, with unit and generated-UI tests.
+    \item Defined agent-performance and product \textbf{metrics for long-horizon} tasks spanning 200+ steps and 45+ minutes.
+    \item Built two \textbf{failure-analysis pipelines}, achieving 100\% recall on evaluated failure modes and 87\% precision with human reviewers; routed failure modes into \textbf{self-healing} review loops that remediated them within \textbf{24 hours}.
+    \item Built a production observability platform for agent performance, cost, latency, user satisfaction, and robustness; established Pareto frontiers to select default model-harness configurations.
+    \item Led C3 Code agent improvement across 200+ deployments and 2K+ users, turning \textbf{production agent traces into prioritized improvements} for engineering, product, and leadership.
+    \item Iteratively improved user satisfaction through feedback-driven engineering fixes, increasing \textbf{feedback capture 25$\times$} and reducing \textbf{user criticism by 45\%}.
+    \item Closed latency and cost feedback loops by identifying common agent-behavior patterns and hardening execution paths through engineering fixes, \textbf{reducing p90 agent-build time and cost by 40+\%}.
+    \item Optimized agent context delivery, reducing context by nearly \textbf{45\%} while maintaining performance and improving speed by \textbf{14\%}; integrated decision models into C3 Code agent workflows, achieving a \textbf{15\% speedup} and \textbf{21\% cost reduction} to date.
+\end{itemize}
+
+\vspace{2pt}
+\hspace{1.1em}\textit{\textbf{C3 MCP}} (MCP tools connecting frontier LLMs to the C3 SDK)
+\begin{itemize}
+    \item Defined usage and tool-performance metrics and developed per-tool evaluation suites.
+    \item Improved tool-use benchmark performance by 9\% through automated \textbf{prompt optimization} (GEPA, MAESTRO); packaged the resulting frameworks for reuse by other teams.
+\end{itemize}
+
+\vspace{2pt}
+\hspace{1.1em}\textit{\textbf{Narwhal}} (LLM adapted to C3 SDK from open-source models)
+\begin{itemize}
+    \item Created three C3DSL \textbf{evaluation benchmarks} with \textbf{750 questions each} across question answering and coding.
+    \item Adapted 30B+ parameter LLMs through \textbf{CPT, SFT, and RL} with VERL, Unsloth, and Accelerate on Azure ML.
+    \item Built a \textbf{post-training synthetic-data generation} pipeline from C3 documentation, usage data, and internal GitHub repositories; generated nearly 3,000 SFT and RL examples, improving internal benchmarks by 14\%.
+    \item Assisted in developing \textbf{GRPO} post-training scripts and modeled reward functions.
+\end{itemize}
+
+\vspace{2pt}
+\hspace{1.1em}\textit{\textbf{Technical Leadership}}
+\begin{itemize}
+    \item Led weekly company-wide GenAI knowledge-sharing sessions with 1,000+ invitees; mentored 5 interns and FTEs.
+\end{itemize}
+
+\vspace{2pt}
+\textbf{Asurion} \hfill May 2024 - Aug 2024\\ 
+\textit{Data Science Intern} \hfill Nashville, TN
+ \begin{itemize}
+    \item Improved purchase-propensity prediction-model AUC by 400 basis points by incorporating GenAI-derived customer features from historical call transcripts, driving \textbf{\$4M in incremental annual sales}.
+ \end{itemize}
+
+% \textbf{CAO's Lab, CMU} \hfill Feb 2023 - April 2024\\ 
+% \textit{Research Assistant} \hfill Pittsburgh, PA
+%  \begin{itemize}
+%     \itemsep -0.4em
+%     \item Developed a Binocular 3-D hand pose estimation system mapping multiple 2D views to 3D space using MediaPipe and Photogrammetry techniques such as Calibration and Triangulation, achieving an RMSE of 1.3 on 60 FPS cameras.
+%     \item Designed Diagnostic Models for Traumatic Brain Injury and Autism from F-MRI Data. Used Contrastive-VAE for removal of confounding brain contour variations, Used Contrastive-PCA and PCA for dimensionality reduction and Clustering.
+%  \end{itemize}
+
+\end{rSection} 
+
+%----------------------------------------------------------------------------------------
+% EDUCATION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Education}
+
+    {\bf Carnegie Mellon University } \hfill {Pittsburgh, PA}\\
+    Master of Science in Artificial Intelligence Engineering, GPA: 4.0/4.0 \hfill {Aug 2023 - Dec 2024}\\[0.55em]
+    {\bf National Institute of Technology Karnataka} \hfill {Surathkal, India}\\
+    Bachelor of Technology, GPA: 9.01/10 \hfill {Jul 2018 – May 2022}
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% TECHNICAL EXPERTISE
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Technical Expertise}
+{\small
+\renewcommand{\arraystretch}{0.92}
+\begin{tabular}{@{}l@{\hspace{0.6em}}p{\dimexpr\linewidth-\skilllabelwidth-0.6em\relax}@{}}
+\textbf{Evaluation Frameworks:} & Agent benchmarking, tool-call evaluation, trajectory analysis \\[0.4em]
+\textbf{Programming:} & Python, SQL, JavaScript, C++ \\[0.4em]
+\textbf{LLM Post-Training:} & PyTorch, Hugging Face, Accelerate, VERL, Unsloth, continual pretraining, SFT, GRPO, LoRA \\[0.4em]
+\textbf{Agent Frameworks:} & LangChain, FastMCP, smolagents, MCP, OpenAI API, Anthropic API \\[0.4em]
+\textbf{Platforms \& Data:} & Azure ML, AWS, Docker, Kafka, DynamoDB, PrestoDB
+\end{tabular}
+}
+\end{rSection}
+
+\end{document}
